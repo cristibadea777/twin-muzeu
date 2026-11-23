@@ -1,0 +1,162 @@
+[
+  {
+    "id": "MON-001",
+    "denumire": "Cetatea Histria (Istros)",
+    "tip": "cetate greacă și romană",
+    "locatie": "Lacul Sinoe, jud. Constanța, 70 km nord de Constanța",
+    "coordonate": {"lat": 44.55, "lon": 29.12},
+    "perioada_activitate": "sec. VII î.Hr. — sec. VII d.Hr.",
+    "cultura": "greacă, romană, romano-bizantină",
+    "suprafata_ha": 42,
+    "stare_conservare": "ruine parțial conservate, săpături active",
+    "descriere": "Cea mai veche cetate de pe teritoriul actual al României, fondată ca colonie mileziană în jurul anului 657 î.Hr. Înfloritor port comercial pe malul pontic. Include ruine ale zidurilor de incintă, temple (Zeus, Afrodita, Theos Megas), terme romane, basilici creștine.",
+    "zone_principale": ["Acropola", "Agora", "Zona sacră", "Terme romane", "Basilica creștină", "Necropolă"],
+    "senzori_activi": {
+      "temperatura_sol_C": 18.5,
+      "umiditate_sol_pct": 65,
+      "nivel_apa_freatica_m": 2.3,
+      "salinitate_sol_gkg": 3.1
+    },
+    "date_simulate": true
+  },
+  {
+    "id": "MON-002",
+    "denumire": "Tropaeum Traiani (Adamclisi)",
+    "tip": "monument comemorativ roman",
+    "locatie": "Adamclisi, jud. Constanța",
+    "coordonate": {"lat": 44.00, "lon": 27.93},
+    "perioada_activitate": "109 d.Hr. (ridicat) — prezent (muzeu)",
+    "cultura": "romană",
+    "suprafata_ha": 2.5,
+    "stare_conservare": "restaurat parțial (1977), muzeu în aer liber",
+    "descriere": "Monument comemorativ circular ridicat de Traian în 109 d.Hr. pentru victoria asupra dacilor și sarmaților. Diametru: 38 m, înălțime originală estimată: 38-40 m. Metopele cu scene de luptă sunt expuse în muzeu. Alături: mausoleu și altar funerar.",
+    "zone_principale": ["Monumentul central (tropaion)", "Mausoleu", "Altar funerar", "Muzeu metope"],
+    "senzori_activi": {
+      "temperatura_aer_C": 21.3,
+      "umiditate_aer_pct": 58,
+      "vant_km_h": 15,
+      "precipitatii_mm_30zile": 12
+    },
+    "date_simulate": true
+  },
+  {
+    "id": "MON-003",
+    "denumire": "Zidurile Tomisului (Constanța antică)",
+    "tip": "fortifcatie urbana",
+    "locatie": "Constanța, zona peninsulei",
+    "coordonate": {"lat": 44.17, "lon": 28.65},
+    "perioada_activitate": "sec. IV î.Hr. — sec. VI d.Hr.",
+    "cultura": "greacă, romană, romano-bizantină",
+    "suprafata_ha": 85,
+    "stare_conservare": "fragmente conservate, rest sub oraș modern",
+    "descriere": "Tomis, cetate greacă fondată în sec. VI î.Hr., mai târziu capitala provinciei Moesia Inferior. Sectoare de zid romane păstrate în zona peninsulei. Inclusiv Edificiul Roman cu Mozaic (sec. III-IV d.Hr.) — cel mai mare mozaic roman din sud-estul Europei.",
+    "zone_principale": ["Edificiul Roman cu Mozaic", "Ziduri de incintă", "Farul genoez", "Piața Ovidiu"],
+    "senzori_activi": {
+      "temperatura_aer_C": 22.1,
+      "umiditate_aer_pct": 70,
+      "nivel_mare_m": 0.15,
+      "vibratii_trafic": "mediu"
+    },
+    "date_simulate": true
+  },
+  {
+    "id": "MON-004",
+    "denumire": "Callatis (Mangalia antică)",
+    "tip": "cetate greacă",
+    "locatie": "Mangalia, jud. Constanța",
+    "coordonate": {"lat": 43.82, "lon": 28.58},
+    "perioada_activitate": "sec. VI î.Hr. — sec. IV d.Hr.",
+    "cultura": "greacă dorica, romană",
+    "suprafata_ha": 25,
+    "stare_conservare": "fragmente vizibile, excavații în curs",
+    "descriere": "Cetate greacă fondată de coloniști dorici din Heracleea Pontică. Prosperă datorită comerțului cu triburile trace locale. Fragmente de ziduri și necropolă. Muzeul de Arheologie Callatis prezintă descoperirile locale.",
+    "zone_principale": ["Ziduri de incintă", "Necropolă", "Fântâni antice", "Zona sacră"],
+    "senzori_activi": {
+      "temperatura_aer_C": 23.0,
+      "umiditate_aer_pct": 72,
+      "nivel_mare_m": 0.08,
+      "eroziune_costiera_mm_an": 15
+    },
+    "date_simulate": true
+  },
+  {
+    "id": "MON-005",
+    "denumire": "Termele Romane din Histria",
+    "tip": "terme romane",
+    "locatie": "Histria, jud. Constanța",
+    "coordonate": {"lat": 44.55, "lon": 29.12},
+    "perioada_activitate": "sec. II-IV d.Hr.",
+    "cultura": "romană",
+    "suprafata_ha": 0.8,
+    "stare_conservare": "ruine bine conservate, parțial reconstituite",
+    "descriere": "Complexul de băi publice al orașului roman Histria. Include frigidarium, tepidarium și caldarium. Sistemul de hipocaust (încălzire sub pardoseală) este vizibil. Demonstrează infrastructura urbană romană.",
+    "zone_principale": ["Frigidarium", "Tepidarium", "Caldarium", "Sistem hipocaust", "Cisterne"],
+    "senzori_activi": {
+      "temperatura_interior_C": 15.2,
+      "umiditate_interior_pct": 80,
+      "infiltratii_apa": "prezente (sector N)",
+      "temperatura_sol_C": 14.8
+    },
+    "date_simulate": true
+  },
+  {
+    "id": "MON-006",
+    "denumire": "Basilica Creștină din Histria",
+    "tip": "basilica paleocrestina",
+    "locatie": "Histria, jud. Constanța",
+    "coordonate": {"lat": 44.55, "lon": 29.12},
+    "perioada_activitate": "sec. V-VII d.Hr.",
+    "cultura": "romano-byzantina",
+    "suprafata_ha": 0.3,
+    "stare_conservare": "fundatii conservate, parti ale absidei",
+    "descriere": "Basilică cu trei nave și absidă semicirculară, construită în faza creștin-timpurie a cetății Histria. Pardoseala cu mozaic parțial păstrată. Martor al întoarcerii locuitorilor la creștinism și al declinului cetății.",
+    "zone_principale": ["Nava centrală", "Abside", "Baptisteriu", "Sacristie"],
+    "senzori_activi": {
+      "temperatura_C": 16.5,
+      "umiditate_pct": 75,
+      "stare_mozaic": "5 fragmente monitorizate"
+    },
+    "date_simulate": true
+  },
+  {
+    "id": "MON-007",
+    "denumire": "Edificiul Roman cu Mozaic (Constanța)",
+    "tip": "edificiu comercial roman",
+    "locatie": "Constanța, str. Traian nr. 1",
+    "coordonate": {"lat": 44.172, "lon": 28.652},
+    "perioada_activitate": "sec. III-IV d.Hr.",
+    "cultura": "romană",
+    "suprafata_ha": 0.15,
+    "stare_conservare": "conservat, accesibil publicului",
+    "descriere": "Edificiu roman cu funcție comercială sau depozit portuar, cel mai impresionant monument roman din Constanța. Suprafața cu mozaic: ~2000 mp. Motive geometrice și vegetale. Cel mai mare mozaic roman din sud-estul Europei.",
+    "zone_principale": ["Sala mozaicului", "Galeriile", "Zona de acces"],
+    "senzori_activi": {
+      "temperatura_interior_C": 19.5,
+      "umiditate_interior_pct": 62,
+      "lumina_lux": 180,
+      "co2_ppm": 650,
+      "vizitatori_zi": 120
+    },
+    "date_simulate": true
+  },
+  {
+    "id": "MON-008",
+    "denumire": "Farul Genovez din Constanța",
+    "tip": "far medieval",
+    "locatie": "Constanța, portul vechi",
+    "coordonate": {"lat": 44.175, "lon": 28.660},
+    "perioada_activitate": "sec. XIV d.Hr. (medieval) — prezent",
+    "cultura": "genoveza, otomana, moderna",
+    "suprafata_ha": 0.05,
+    "stare_conservare": "consolidat, accesibil parțial",
+    "descriere": "Far construit de negustorii genovezi în sec. XIV, perioada de dominație comercială genoveză la Marea Neagră. Refăcut în perioadele otomană și modernă. Martor al activității maritime milenare a portului Constanța.",
+    "zone_principale": ["Turnul farului", "Baza medievală", "Instalații moderne"],
+    "senzori_activi": {
+      "temperatura_C": 20.8,
+      "umiditate_pct": 78,
+      "vant_km_h": 22,
+      "salinitate_aer": "ridicata"
+    },
+    "date_simulate": true
+  }
+]
