@@ -1,0 +1,6 @@
+{
+    "python.analysis.extraPaths": [
+        "./twin_muzeu",
+        "./twin_muzeu/agents"
+    ]
+}
